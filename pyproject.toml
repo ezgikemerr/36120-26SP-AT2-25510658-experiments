@@ -1,0 +1,45 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "project_at2_25510658"
+version = "0.0.1"
+description = "This repository is used during data acquisition, exploratory data analysis, feature engineering, model development, experimentation, evaluation and reporting."
+authors = [
+  { name = "Ezgi Kemer Alp" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+dependencies = [
+    "jupyterlab==4.2.3",
+    "loguru",
+    "matplotlib>=3.11.1",
+    "mkdocs",
+    "pandas==2.2.2",
+    "pip",
+    "python-dotenv",
+    "ruff",
+    "scikit-learn==1.6.1",
+    "tqdm",
+    "typer",
+]
+requires-python = "==3.12.13"
+
+
+[tool.ruff]
+line-length = 99
+src = ["project_at2_25510658"]
+include = ["pyproject.toml", "project_at2_25510658/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["project_at2_25510658"]
+force-sort-within-sections = true
+
