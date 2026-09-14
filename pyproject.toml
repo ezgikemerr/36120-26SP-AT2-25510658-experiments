@@ -25,6 +25,7 @@ dependencies = [
     "python-dotenv",
     "ruff",
     "scikit-learn==1.6.1",
+    "seaborn>=0.13.2",
     "tqdm",
     "typer",
 ]
