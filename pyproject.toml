@@ -16,6 +16,7 @@ classifiers = [
     
 ]
 dependencies = [
+    "group32-25510658-package==0.0.3",
     "jupyterlab==4.2.3",
     "loguru",
     "matplotlib>=3.11.1",
