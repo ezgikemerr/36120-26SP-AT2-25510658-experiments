@@ -1,5 +1,7 @@
 # project_at2_25510658
-
+<a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
+    <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
+</a>
 ---
 
 # Author
@@ -366,6 +368,3 @@ These serialized models can subsequently be loaded for inference and used by the
 
 ---
 
-<a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
-    <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
-</a>
