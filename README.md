@@ -2,6 +2,7 @@
 <a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
+
 ---
 
 # Author
@@ -14,17 +15,6 @@ University of Technology Sydney (UTS)
 
 ---
 
-This repository contains the experimental machine learning work developed for Advanced Machine Learning Assignment 2.
-
-The project uses historical weather data to develop and evaluate two weather-based machine learning applications:
-
-1. **Comfort Climate Index (CCI) Forecasting** – a regression task that predicts future CCI values for Day 1, Day 2, and Day 3.
-2. **Weather Hazard Classification (WHC)** – a multiclass classification task that predicts the weather hazard risk category exactly 7 days ahead.
-
-The repository contains the complete experimental workflow, including data acquisition, exploratory data analysis, data preparation, feature engineering, model development, hyperparameter experimentation, model evaluation, baseline comparison, model interpretation, and saved model artefacts.
-
----
-
 # Installation and Setup
 
 ## 1. Clone or Download the Repository
@@ -32,16 +22,12 @@ The repository contains the complete experimental workflow, including data acqui
 Clone the experiments repository from GitHub:
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/ezgikemerr/36120-26SP-AT2-25510658-experiments.git>
+cd 36120-26SP-AT2-25510658-experiments
 ```
 
-Then move into the project directory:
 
-```bash
-cd 36120-26SP-AT2-25510658-experiments/project_at2_25510658
-```
-
-Alternatively, download the repository as a ZIP file from GitHub, extract it, and open the `project_at2_25510658` directory.
+Alternatively, download the repository as a ZIP file from GitHub, extract it, and open the `36120-26SP-AT2-25510658-experiments.zip` directory.
 
 ---
 
@@ -71,7 +57,7 @@ pip install uv
 
 ## 4. Create the Environment and Install Dependencies
 
-From inside the `project_at2_25510658` directory, run:
+For install dependencies run for terminal:
 
 ```bash
 uv sync
@@ -138,7 +124,7 @@ The `weather_hazard` directory contains the WHC multiclass classification experi
 
 To reproduce the experiments:
 
-1. Open the `project_at2_25510658` directory in Visual Studio Code.
+1. Open the project directory in Visual Studio Code.
 2. Open a terminal in the project directory.
 3. Run `uv sync` to create/synchronise the project environment and install dependencies.
 4. Select the `.venv` environment as the Python interpreter.
@@ -146,10 +132,18 @@ To reproduce the experiments:
 6. Select the same `.venv` environment as the Jupyter kernel.
 7. Run the notebook cells from top to bottom.
 
-For a final reproducibility check, restart the notebook kernel and run all cells from the beginning. This ensures that the results do not depend on variables remaining from a previous notebook session.
 
 ---
+This repository contains the experimental machine learning work developed for Advanced Machine Learning Assignment 2.
 
+The project uses historical weather data to develop and evaluate two weather-based machine learning applications:
+
+1. **Comfort Climate Index (CCI) Forecasting** – a regression task that predicts future CCI values for Day 1, Day 2, and Day 3.
+2. **Weather Hazard Classification (WHC)** – a multiclass classification task that predicts the weather hazard risk category exactly 7 days ahead.
+
+The repository contains the complete experimental workflow, including data acquisition, exploratory data analysis, data preparation, feature engineering, model development, hyperparameter experimentation, model evaluation, baseline comparison, model interpretation, and saved model artefacts.
+
+---
 ## Project Overview
 
 Historical weather observations were collected using the **Open-Meteo Historical Weather API** for Sydney, Australia.
