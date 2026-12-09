@@ -15,6 +15,16 @@ University of Technology Sydney (UTS)
 
 ---
 
+# Backend API
+
+```text
+Live API:
+https://ekalp-weather-intelligence-api.onrender.com
+
+Swagger Documentation:
+https://ekalp-weather-intelligence-api.onrender.com/docs
+```
+
 # Installation and Setup
 
 ## 1. Clone or Download the Repository
